@@ -1,0 +1,146 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Fill Full Details</title>
+    <link rel="stylesheet" href="form.css" />
+  </head>
+
+  <body>
+    <form
+      id="userForm"
+      action="http://localhost:3000/submit"
+      method="POST"
+      enctype="multipart/form-data"
+    >
+      <script>
+        const a = 10 % 3; // modulo works directly in browser JS
+        console.log(a); // 1
+        document
+          .getElementById("userForm")
+          .addEventListener("submit", function (e) {
+            let contact = document.querySelector("input[name='contact']").value;
+
+            // Contact number validation (10 digits)
+            let phonePattern = /^[0-9]{10}$/;
+
+            if (!phonePattern.test(contact)) {
+              alert("Please enter valid 10 digit contact number.");
+              e.preventDefault();
+              return false;
+            }
+
+            alert("Form submitted successfully!");
+          });
+      </script>
+      <table>
+        <div class="header">
+          <img src="logo.png" alt="Logo" class="logo" />
+          <h1 class="title">SHREE SHUBHA BIHAN SUPPLIERS</h1>
+        </div>
+        <tr>
+          <td>Full Name <span class="required">*</span></td>
+          <td>
+            <input
+              type="text"
+              name="fullname"
+              placeholder="Enter your full name"
+              required
+            />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Father's Name <span class="required">*</span></td>
+          <td>
+            <input
+              type="text"
+              name="fathername"
+              placeholder="Enter father's name"
+              required
+            />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Contact Number:<span style="color: red">*</span></td>
+          <td>
+            <input
+              type="tel"
+              name="contact"
+              placeholder="Enter your phone number"
+              required
+            />
+          </td>
+        </tr>
+        <tr>
+          <td>Address:<span style="color: red">*</span></td>
+          <td>
+            <input
+              type="text"
+              name="address"
+              placeholder="Enter your Address"
+            />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Date of Birth <span class="required">*</span></td>
+          <td><input type="date" name="dob" required /></td>
+        </tr>
+
+        <tr>
+          <td>Gender <span class="required">*</span></td>
+          <td>
+            <input type="radio" name="gender" value="Male" required /> Male
+            <input type="radio" name="gender" value="Female" /> Female
+          </td>
+        </tr>
+
+        <tr>
+          <td>Marital Status <span class="required">*</span></td>
+          <td>
+            <select name="marital" required>
+              <option value="">-- Select Marital Status --</option>
+              <option value="Married">Married</option>
+              <option value="Unmarried">Unmarried</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Nationality <span class="required">*</span></td>
+          <td>
+            <select name="nationality" required>
+              <option value="">-- Select Nationality --</option>
+              <option value="Nepal">Nepali</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Upload Photo <span class="required">*</span></td>
+          <td>
+            <input type="file" name="photo" accept=".jpg,.jpeg,.png" required />
+          </td>
+        </tr>
+
+        <tr>
+          <td>National ID (Upload) <span class="required">*</span></td>
+          <td>
+            <input type="file" name="idPhoto" accept="image/*,.pdf" required />
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="2" align="right">
+            <button type="reset" class="clear-btn">Clear</button>
+            <button type="submit" class="submit-btn">Submit</button>
+          </td>
+        </tr>
+      </table>
+    </form>
+    <script>
+      2002;
+    </script>
+  </body>
+</html>

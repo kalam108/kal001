@@ -1,2 +1,4 @@
 pass key: nSKQuPJUEHeG0JmG
 pass key: mongodb+srv://kal_db_user:nSKQuPJUEHeG0JmG@kal.qugoyn3.mongodb.net/?appName=Kal
+cd /Users/pratimashrestha/Desktop/form/backend
+node server.js  ==> This run in terminal to start the server. Make sure you have Node.js installed and the necessary dependencies (like express and mongoose) in your project.
